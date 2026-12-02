@@ -1,0 +1,182 @@
+{
+  "seed": 203,
+  "items": [
+    {
+      "name": "Аптечка",
+      "weight": 3,
+      "value": 5
+    },
+    {
+      "name": "Компас",
+      "weight": 15,
+      "value": 19
+    },
+    {
+      "name": "Тент",
+      "weight": 11,
+      "value": 10
+    },
+    {
+      "name": "Палатка",
+      "weight": 2,
+      "value": 28
+    },
+    {
+      "name": "Фонарь ручной",
+      "weight": 11,
+      "value": 30
+    },
+    {
+      "name": "Фонарь налобный",
+      "weight": 6,
+      "value": 23
+    },
+    {
+      "name": "Горелка газовая",
+      "weight": 5,
+      "value": 27
+    },
+    {
+      "name": "Горелка спиртовая",
+      "weight": 2,
+      "value": 28
+    },
+    {
+      "name": "Фильтр воды",
+      "weight": 5,
+      "value": 15
+    },
+    {
+      "name": "Таблетки очистки",
+      "weight": 12,
+      "value": 7
+    },
+    {
+      "name": "Коврик складной",
+      "weight": 13,
+      "value": 8
+    },
+    {
+      "name": "Коврик надувной",
+      "weight": 3,
+      "value": 7
+    },
+    {
+      "name": "Котелок",
+      "weight": 10,
+      "value": 27
+    },
+    {
+      "name": "Кружка",
+      "weight": 7,
+      "value": 22
+    },
+    {
+      "name": "Термос",
+      "weight": 6,
+      "value": 22
+    },
+    {
+      "name": "Фляга",
+      "weight": 8,
+      "value": 18
+    },
+    {
+      "name": "Карта",
+      "weight": 5,
+      "value": 19
+    },
+    {
+      "name": "Блокнот",
+      "weight": 13,
+      "value": 7
+    },
+    {
+      "name": "Карандаш",
+      "weight": 6,
+      "value": 6
+    },
+    {
+      "name": "Верёвка",
+      "weight": 9,
+      "value": 23
+    },
+    {
+      "name": "Карабин",
+      "weight": 9,
+      "value": 12
+    },
+    {
+      "name": "Перчатки",
+      "weight": 11,
+      "value": 9
+    },
+    {
+      "name": "Плащ",
+      "weight": 3,
+      "value": 4
+    },
+    {
+      "name": "Чехол",
+      "weight": 15,
+      "value": 16
+    },
+    {
+      "name": "Лопата",
+      "weight": 14,
+      "value": 23
+    },
+    {
+      "name": "Свисток",
+      "weight": 4,
+      "value": 19
+    },
+    {
+      "name": "Батарейки",
+      "weight": 10,
+      "value": 15
+    },
+    {
+      "name": "Ремнабор",
+      "weight": 3,
+      "value": 24
+    },
+    {
+      "name": "Полотенце",
+      "weight": 12,
+      "value": 30
+    },
+    {
+      "name": "Запас еды",
+      "weight": 9,
+      "value": 13
+    }
+  ],
+  "capacity": 90,
+  "mandatory": [
+    1,
+    2
+  ],
+  "conflicts": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      11,
+      12
+    ]
+  ]
+}

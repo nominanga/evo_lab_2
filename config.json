@@ -1,0 +1,11 @@
+{
+  "runs": 20, "seed_base": 1000, "instance": "items.json",
+  "pop_size": 30, "generations": 40, "tournament_k": 3,
+  "crossover_prob": 0.9, "bit_mutation_prob": 0.03333333333333333,
+  "experiments": [
+    {"name": "repair_one", "method": "repair", "operator": "one_point"},
+    {"name": "penalty_one", "method": "penalty", "operator": "one_point"},
+    {"name": "repair_uniform", "method": "repair", "operator": "uniform"},
+    {"name": "random_feasible", "method": "random", "operator": null}
+  ]
+}
