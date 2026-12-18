@@ -24,9 +24,14 @@ def main():
     parser.add_argument("--config", type=Path, default=Path("config.json"))
     parser.add_argument("--runs", type=int)
     parser.add_argument("--seed-base", type=int)
+    parser.add_argument("--generations", type=int, help="число поколений для сравнения бюджетов")
     parser.add_argument("--out", type=Path, default=Path("results"))
     args = parser.parse_args()
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
+    if args.generations is not None:
+        if args.generations < 0:
+            parser.error("--generations должен быть неотрицательным")
+        cfg["generations"] = args.generations
     runs = cfg["runs"] if args.runs is None else args.runs
     first = cfg["seed_base"] if args.seed_base is None else args.seed_base
     if runs < 1:
